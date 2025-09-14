@@ -1,0 +1,22 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+tr,td{
+    font-size: 1.5rem;
+}
+td{
+    width: 49%;
+    padding: 0.4rem;
+    padding-left: 0.5rem;
+    
+}
+div{
+    width: 80% !important;
+    background-color: rgb(219, 219, 219);
+    border-radius: 1rem;
+   
+}
+table{
+    width: 100%;
+}
